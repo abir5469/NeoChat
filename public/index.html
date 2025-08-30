@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>⚡ NeoChat — AI Assistant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Animated background layer -->
+  <div class="bg-anim"></div>
+  <div class="orbs">
+    <span class="orb orb1"></span>
+    <span class="orb orb2"></span>
+    <span class="orb orb3"></span>
+  </div>
+
+  <!-- LOGIN SCREEN -->
+  <section id="login-screen" class="card fade-in">
+    <h1 class="glow-title">
+    ⚡NEO<span>Chat</span>
+      <small class="subtitle">Fast - Secure & Smart</small>
+    </h1>
+    <div class="form">
+      <label>Username</label>
+      <input id="username" type="text" placeholder="admin" autocomplete="username" />
+      <label>Password</label>
+      <input id="password" type="password" placeholder="••••" autocomplete="current-password" />
+      <button id="login-btn" class="btn">Login</button>
+      <p id="login-error" class="error"></p>
+      
+    </div>
+  </section>
+
+  <!-- CHAT SCREEN -->
+  <section id="chat-screen" class="card hidden rise-in">
+    <header class="chat-header">
+      <div class="brand">
+        <span class="logo">⚡</span>
+        <div>
+          <div class="title">NEOChat</div>
+          <div class="tagline">Your Gemini-powered copilot</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="new-chat" class="btn ghost">New Chat</button>
+        <button id="logout" class="btn danger">Logout</button>
+      </div>
+    </header>
+
+    <main id="chat-box" class="chat-box"></main>
+
+    <footer class="composer">
+      <input id="user-input" type="text" placeholder="Type a message and press Enter…" />
+      <button id="send-btn" class="btn primary">Send ↵</button>
+    </footer>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+<!--http://localhost:5000 --!>
